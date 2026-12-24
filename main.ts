@@ -128,7 +128,7 @@ await runBot({
         (c.peakRatio >= 1.45 && ratio <= c.peakRatio * 0.78) || // trailing give-back
         held > 9000 ||                                     // time stop (~17 min)
         stale ||                                           // dead curve, free the slot
-        (c.flow < -0.6 && ratio > 1.03);                   // flow flipped while green
+        (c.flow < -0.8 && ratio > 1.05);                   // flow flipped while green
       if (exit) {
         c.selling = true;
         orders.push({ side: 'sell', mint, token_amount: pos.token_amount, max_slippage_bps: 1500 });
